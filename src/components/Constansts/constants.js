@@ -280,7 +280,7 @@ export const projects = [
       "A modern and responsive personal portfolio website designed to showcase professional experience, technical skills, projects, and educational background. It features an interactive homepage, categorized technical skills, detailed project showcases, professional experience timelines, and a contact section. The portfolio provides an elegant user interface with smooth animations and an easy navigation experience, helping recruiters and clients explore the developer's work and expertise.",
     image: portfolioLogo,
     tags: ["React JS", "html", "css", "bootstrap"],
-    github: "https://github.com/manojbhosale007/manoj_bhosale.git",
+    github: "https://github.com/student-chetan3300/myPortfolio.git",
     webapp: "",
   },
   {
