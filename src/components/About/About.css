@@ -1,0 +1,189 @@
+
+/* ================= ABOUT SECTION ================= */
+
+.about-section {
+    width: 100%;
+    min-height: 100vh;
+    background: #050816;
+    padding: 100px 0 80px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.about-section .container {
+    max-width: 1450px;
+}
+
+/* Heading */
+
+.gradient-text {
+    background: linear-gradient(90deg, #8b5cf6, #ec4899);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.typing-text {
+    color: #a855f7;
+}
+
+.about-section h1 {
+    font-size: clamp(38px, 4vw, 68px);
+    line-height: 1.2;
+}
+
+.about-section h3 {
+    font-size: clamp(20px, 2vw, 30px);
+    line-height: 1.5;
+}
+
+/* Description */
+
+.about-description {
+    max-width: 600px;
+    line-height: 1.8;
+    font-size: 19px;
+}
+
+/* Buttons */
+
+.resume-btn {
+    background: linear-gradient(90deg, #7c3aed, #c026d3);
+    border: none;
+    transition: 0.3s ease;
+}
+
+.resume-btn:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(90deg, #6d28d9, #a21caf);
+}
+
+/* ================= PROFILE IMAGE ================= */
+
+.profile-wrapper {
+    position: relative;
+    width: 420px;
+    height: 420px;
+    max-width: 100%;
+    margin: auto;
+}
+
+.profile-glow {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: #8b5cf6;
+    filter: blur(80px);
+    opacity: 0.35;
+    transform: scale(1.1);
+}
+
+.profile-image {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 5px solid #8b5cf6;
+    box-shadow: 0 0 60px rgba(139, 92, 246, 0.5);
+}
+
+/* ================= TABLET & DESKTOP MODE ================= */
+
+@media (min-width: 768px) and (max-width: 1100px) {
+
+    .about-section {
+        padding: 100px 15px 60px;
+    }
+
+    .profile-wrapper {
+        width: 320px;
+        height: 320px;
+    }
+
+    .about-section h1 {
+        font-size: 42px;
+    }
+
+    .about-section h3 {
+        font-size: 21px;
+    }
+
+    .about-description {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .about-section .btn {
+        padding: 12px 18px !important;
+        font-size: 14px;
+    }
+
+}
+
+/* ================= MOBILE VIEW ================= */
+
+@media (max-width: 767px) {
+
+    .about-section {
+        min-height: auto;
+        padding: 110px 15px 70px;
+        text-align: center;
+    }
+
+    .about-section .row {
+        row-gap: 35px;
+    }
+
+    .profile-wrapper {
+        width: 280px;
+        height: 280px;
+        margin-bottom: 10px;
+    }
+
+    .about-section h1 {
+        font-size: 40px;
+    }
+
+    .about-section h3 {
+        font-size: 20px;
+    }
+
+    .about-description {
+        font-size: 16px;
+        line-height: 1.7;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .about-section .btn {
+        min-width: 140px;
+    }
+
+    .about-section .d-flex {
+        justify-content: center;
+    }
+
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 400px) {
+
+    .profile-wrapper {
+        width: 235px;
+        height: 235px;
+    }
+
+    .about-section h1 {
+        font-size: 34px;
+    }
+
+    .about-section h3 {
+        font-size: 18px;
+    }
+
+    .about-description {
+        font-size: 15px;
+    }
+
+}

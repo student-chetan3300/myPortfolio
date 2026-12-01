@@ -1,0 +1,111 @@
+.experience-section{
+    background:#050816;
+    padding:90px 0;
+}
+
+.heading-line{
+    width:90px;
+    height:4px;
+    background:#8b5cf6;
+    border-radius:20px;
+}
+
+.timeline{
+    position:relative;
+    max-width:900px;
+    margin:auto;
+}
+
+.timeline::before{
+    content:"";
+    position:absolute;
+    left:30px;
+    top:0;
+    width:3px;
+    height:100%;
+    background:#8b5cf6;
+}
+
+.timeline-item{
+    position:relative;
+    padding-left:90px;
+    margin-bottom:50px;
+}
+
+.timeline-icon{
+    position:absolute;
+    left:0;
+    top:15px;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    border:4px solid #8b5cf6;
+    overflow:hidden;
+    background:#fff;
+}
+
+.experience-card{
+    background:#111827;
+    border:1px solid rgba(139,92,246,.4);
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(139,92,246,.2);
+    transition:.3s;
+}
+
+.experience-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 35px rgba(139,92,246,.45);
+}
+
+.company-logo{
+    width:60px;
+    height:60px;
+    border-radius:10px;
+    object-fit:cover;
+}
+
+.skill-badge{
+    background:#8b5cf6;
+    color:#fff;
+    padding:8px 14px;
+    font-size:13px;
+    font-weight:500;
+}
+
+@media(max-width:768px){
+
+.timeline::before{
+    left:20px;
+}
+
+.timeline-item{
+    padding-left:70px;
+}
+
+.timeline-icon{
+    width:45px;
+    height:45px;
+}
+
+.company-logo{
+    width:50px;
+    height:50px;
+}
+
+}
+
+.experience-date {
+  display: block !important;
+  color: #ffffff !important;
+  font-size: 14px;
+  font-weight: 500;
+  margin-top: 8px;
+  opacity: 1 !important;
+  visibility: visible !important;
+  position: relative;
+  z-index: 2;
+}
+
+.experience-card {
+  overflow: visible;
+}

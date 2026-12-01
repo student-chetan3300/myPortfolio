@@ -1,0 +1,66 @@
+.contact-section{
+    background:#050816;
+    padding:90px 0;
+}
+
+.heading-line{
+    width:90px;
+    height:4px;
+    background:#8b5cf6;
+    border-radius:20px;
+}
+
+.contact-card{
+    background:#111827;
+    border:1px solid rgba(139,92,246,.35);
+    border-radius:20px;
+    box-shadow:0 0 25px rgba(139,92,246,.20);
+}
+
+.custom-input{
+    background:#1f2937;
+    border:1px solid #374151;
+    color:#fff;
+    padding:14px;
+    border-radius:10px;
+}
+
+.custom-input::placeholder{
+    color:#9ca3af;
+}
+
+.custom-input:focus{
+    background:#1f2937;
+    color:#fff;
+    border-color:#8b5cf6;
+    box-shadow:0 0 10px rgba(139,92,246,.4);
+}
+
+.contact-btn{
+    background:#8b5cf6;
+    color:#fff;
+    padding:12px;
+    font-size:18px;
+    font-weight:600;
+    border:none;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.contact-btn:hover{
+    background:#7c3aed;
+    color:#fff;
+    transform:translateY(-3px);
+}
+
+@media(max-width:768px){
+
+.contact-section{
+    padding:70px 0;
+}
+
+.contact-card{
+    margin:0 10px;
+}
+
+}
